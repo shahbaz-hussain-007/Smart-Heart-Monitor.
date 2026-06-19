@@ -1,4 +1,5 @@
-# 🫀 Smart Heart Monitor — Real-Time Dashboard
+# 🫀
+ Smart Heart Monitor — Real-Time Dashboard
 
 A complete end-to-end heart monitoring system with ESP32-S3 sensors, a Flask ML prediction API, a real-time web dashboard, and SQLite data persistence.
 
