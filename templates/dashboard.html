@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Heart Monitor — Real-Time Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <h1>❤️ Smart Heart Monitor</h1>
+            <p class="subtitle">Real-Time Sensor Monitoring & Health Prediction</p>
+            <div class="connection-status" id="connectionStatus">
+                <span class="status-dot offline"></span>
+                <span id="statusText">Waiting for data...</span>
+            </div>
+        </header>
+
+        <!-- Status Banner -->
+        <div class="status-banner" id="statusBanner">
+            <span class="status-label">Current Status:</span>
+            <span class="status-value" id="statusValue">—</span>
+            <span class="confidence-label">Confidence:</span>
+            <span class="confidence-value" id="confidenceValue">—</span>
+        </div>
+
+        <!-- Sensor Cards Row -->
+        <div class="sensor-grid">
+            <div class="sensor-card">
+                <div class="sensor-icon heart-icon">❤️</div>
+                <div class="sensor-label">Heart Rate</div>
+                <div class="sensor-value" id="heartRate">—</div>
+                <div class="sensor-unit">bpm</div>
+            </div>
+            <div class="sensor-card">
+                <div class="sensor-icon spo2-icon">🫁</div>
+                <div class="sensor-label">SpO₂</div>
+                <div class="sensor-value" id="spo2">—</div>
+                <div class="sensor-unit">%</div>
+            </div>
+            <div class="sensor-card">
+                <div class="sensor-icon temp-icon">🌡️</div>
+                <div class="sensor-label">Temperature</div>
+                <div class="sensor-value" id="temperature">—</div>
+                <div class="sensor-unit">°C</div>
+            </div>
+            <div class="sensor-card">
+                <div class="sensor-icon pressure-icon">⚡</div>
+                <div class="sensor-label">Pressure Score</div>
+                <div class="sensor-value" id="pressureScore">—</div>
+                <div class="sensor-unit">/100</div>
+            </div>
+            <div class="sensor-card">
+                <div class="sensor-icon activity-icon">🏃</div>
+                <div class="sensor-label">Activity Level</div>
+                <div class="sensor-value" id="activityLevel">—</div>
+                <div class="sensor-unit">index</div>
+            </div>
+            <div class="sensor-card">
+                <div class="sensor-icon eda-icon">💧</div>
+                <div class="sensor-label">EDA Moisture</div>
+                <div class="sensor-value" id="edaMoisture">—</div>
+                <div class="sensor-unit">index</div>
+            </div>
+        </div>
+
+        <!-- Charts Row -->
+        <div class="charts-row">
+            <div class="chart-card">
+                <h3>Heart Rate & SpO₂ Over Time</h3>
+                <canvas id="heartChart" height="250"></canvas>
+            </div>
+            <div class="chart-card">
+                <h3>Temperature & Pressure Over Time</h3>
+                <canvas id="tempChart" height="250"></canvas>
+            </div>
+        </div>
+
+        <!-- Last Readings Table -->
+        <div class="table-card">
+            <h3>Recent Readings</h3>
+            <div class="table-wrapper">
+                <table id="readingsTable">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>HR (bpm)</th>
+                            <th>SpO₂ (%)</th>
+                            <th>Temp (°C)</th>
+                            <th>EDA</th>
+                            <th>Pressure</th>
+                            <th>Activity</th>
+                            <th>Status</th>
+                            <th>Confidence</th>
+                        </tr>
+                    </thead>
+                    <tbody id="readingsBody">
+                        <tr><td colspan="9" class="no-data">No readings yet. Waiting for ESP32 data...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+</html>
