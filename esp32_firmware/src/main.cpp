@@ -31,7 +31,7 @@ const char* WIFI_SSID     = "YOUR_WIFI_SSID";
 const char* WIFI_PASSWORD = "YOUR_WIFI_PASSWORD";
 
 // Flask API endpoint (use your server's IP address when on LAN)
-const char* API_URL = "http://192.168.1.100:5000/sensor_data";
+const char* API_URL = "http://172.20.10.5:5000/sensor_data";
 
 // ---------------------------------------------------------------------------
 // Pin Assignments (ESP32-S3)

@@ -211,6 +211,7 @@ heart_monitoring_system/
 ### "Address already in use" when starting
 The server is already running. Go to `http://127.0.0.1:5000/dashboard`.
 
+
 ### "Model not found" error
 Run this first to train the model:
 ```cmd
@@ -224,6 +225,7 @@ No readings in the database yet. Send a test POST (see **Testing** section above
 - Check SSID and password in `main.cpp`
 - Make sure the ESP32-S3 is within range
 - Use **2.4 GHz WiFi** (ESP32 doesn't support 5 GHz)
+
 
 ---
 
