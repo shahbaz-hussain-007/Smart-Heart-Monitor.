@@ -1,0 +1,101 @@
+﻿HeartRate,SpO2,Temperature,EDA_Moisture,Status,Pressure_Score,Pressure_Level,Status
+46,84,38.6,9.7,Critical,73,High,2
+100,95,38,5.9,Warning,9.5,Low,1
+153,90,38.5,8.5,Critical,62.2,High,2
+110,94,37.5,6.6,Warning,18.6,Low,1
+105,95,37.7,7,Warning,13.8,Low,1
+116,92,37.6,4.6,Warning,24.4,Low,1
+87,95,36.9,1.9,Normal,3.1,Low,0
+135,86,38.2,10.1,Critical,66.6,High,2
+68,96,36.2,3.4,Normal,8.5,Low,0
+98,98,37.3,3.6,Normal,5.8,Low,0
+88,99,36.2,4.7,Normal,10.6,Low,0
+66,97,37,4.3,Normal,6.9,Low,0
+143,90,38.8,11.9,Critical,66.9,High,2
+84,95,36.5,3.3,Normal,5.3,Low,0
+150,89,39.1,9.9,Critical,86.4,Very High,2
+97,96,36.3,1.3,Normal,4.1,Low,0
+44,87,39.2,10.7,Critical,85.1,Very High,2
+136,87,39.3,7.6,Critical,78.5,Very High,2
+73,95,36.4,3.3,Normal,6.3,Low,0
+65,98,37.1,1.3,Normal,2.1,Low,0
+102,95,37.9,6.4,Warning,11.3,Low,1
+40,86,38.4,9.3,Critical,75.6,Very High,2
+73,97,36.8,2.3,Normal,3.7,Low,0
+101,92,37.7,7,Warning,20.8,Low,1
+157,88,38.6,12.3,Critical,86.7,Very High,2
+95,98,36.2,1.9,Normal,6.1,Low,0
+116,93,37.8,4.6,Warning,21.4,Low,1
+155,84,38.7,10.2,Critical,83.8,Very High,2
+98,96,37.3,4.7,Normal,7.6,Low,0
+123,89,38.1,10.6,Critical,60,High,2
+66,98,36.7,0.6,Normal,1,Low,0
+103,94,37.9,6.5,Warning,15,Low,1
+43,84,38.3,8.3,Critical,69.6,High,2
+91,98,37.3,1.6,Normal,2.6,Low,0
+151,85,39.4,10,Critical,91.2,Very High,2
+71,96,36.8,2.4,Normal,3.9,Low,0
+100,95,37.8,6.7,Warning,10.8,Low,1
+107,94,37.7,5.4,Warning,15.2,Low,1
+107,94,37.7,5.1,Warning,14.7,Low,1
+75,99,36.5,4.1,Normal,6.6,Low,0
+107,95,37.8,6.6,Warning,14.1,Low,1
+119,92,37.9,4.5,Warning,25.8,Moderate,1
+75,97,36.6,4.7,Normal,7.6,Low,0
+148,91,39.4,10.4,Critical,72.4,High,2
+72,97,36.1,3.2,Normal,9.2,Low,0
+83,95,36.4,0.5,Normal,1.8,Low,0
+39,87,39.3,8.5,Critical,87.9,Very High,2
+73,97,37.1,2.9,Normal,4.7,Low,0
+106,94,37.8,5.9,Warning,15.5,Low,1
+61,96,36.8,0.6,Normal,1,Low,0
+86,97,36.7,1,Normal,1.6,Low,0
+81,99,37.4,4.1,Normal,6.6,Low,0
+85,95,36.5,2.8,Normal,4.5,Low,0
+119,95,37.6,5.7,Warning,18.7,Low,1
+62,99,36.9,1.2,Normal,1.9,Low,0
+122,90,39,9.1,Critical,54.7,High,2
+86,97,36.6,0.7,Normal,1.1,Low,0
+113,93,38,5.5,Warning,21.4,Low,1
+118,93,37.7,6.9,Warning,26.1,Moderate,1
+39,88,38.2,7.7,Critical,71.2,High,2
+119,94,38,6.5,Warning,23,Low,1
+37,84,39,9.4,Critical,87.2,Very High,2
+108,92,37.7,6.3,Warning,23.2,Low,1
+103,94,37.9,5.1,Warning,12.7,Low,1
+110,95,37.9,5,Warning,13.1,Low,1
+139,86,39.2,7.7,Critical,78.7,Very High,2
+105,95,37.5,6,Warning,12.2,Low,1
+148,88,38.4,11.9,Critical,78.8,Very High,2
+120,95,37.9,6.1,Warning,19.8,Low,1
+39,84,39.4,12,Critical,95,Very High,2
+142,85,38,7.7,Critical,63.4,High,2
+104,95,38,5.1,Warning,10.2,Low,1
+102,92,37.5,4.9,Warning,17.9,Low,1
+119,95,37.5,6.9,Warning,20.6,Low,1
+46,87,38.2,7.6,Critical,64.1,High,2
+107,95,37.8,5.4,Warning,12.2,Low,1
+44,85,39.3,12.1,Critical,88.7,Very High,2
+89,97,36.5,1,Normal,1.6,Low,0
+42,87,38.9,12.2,Critical,85.3,Very High,2
+117,93,37.8,6.1,Warning,24.3,Low,1
+111,94,37.7,5.2,Warning,16.9,Low,1
+44,85,39.4,11.7,Critical,89.5,Very High,2
+108,95,37.7,6.9,Warning,15.1,Low,1
+74,97,36.4,4.6,Normal,8.4,Low,0
+80,96,36.3,0.7,Normal,3.1,Low,0
+115,92,37.8,5.2,Warning,24.9,Low,1
+92,97,36.2,2,Normal,6.2,Low,0
+83,99,36.9,3.5,Normal,5.6,Low,0
+82,99,37,3.2,Normal,5.2,Low,0
+121,88,39.1,10.3,Critical,72.5,High,2
+146,88,38.7,8.4,Critical,76.3,Very High,2
+35,86,39.1,10.3,Critical,92,Very High,2
+152,89,39.1,10.8,Critical,88.8,Very High,2
+48,91,39.1,12.4,Critical,64.4,High,2
+70,97,37,3.6,Normal,5.8,Low,0
+108,95,37.9,5.1,Warning,12.2,Low,1
+123,85,38.8,12.2,Critical,72.4,High,2
+77,96,36.7,2.2,Normal,3.5,Low,0
+48,85,38.9,10.7,Critical,76.9,Very High,2
+109,94,37.6,4.9,Warning,15.4,Low,1

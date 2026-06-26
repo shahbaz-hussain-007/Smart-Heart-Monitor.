@@ -1,0 +1,57 @@
+======================================================================
+SMART HEART MONITORING -- ML MODEL EVALUATION REPORT
+======================================================================
+
+Dataset shape: (100, 6)
+Class distribution:
+Status.1
+0    34
+1    33
+2    33
+
+PHASE 1 -- DATA INSPECTION
+----------------------------------------
+Missing values: 0
+Duplicated rows: 0
+
+PHASE 4 -- BASELINE (Random Forest)
+----------------------------------------
+Accuracy : 1.0000
+Precision: 1.0000
+Recall   : 1.0000
+F1 Score : 1.0000
+Confusion Matrix:
+[[7 0 0]
+ [0 7 0]
+ [0 0 6]]
+
+PHASE 5 -- MODEL COMPARISON
+----------------------------------------
+              Model  Accuracy  Precision  Recall  F1
+      Random Forest       1.0        1.0     1.0 1.0
+      Decision Tree       1.0        1.0     1.0 1.0
+                KNN       1.0        1.0     1.0 1.0
+Logistic Regression       1.0        1.0     1.0 1.0
+
+Recommended model: Random Forest
+
+PHASE 6 -- HYPERPARAMETER TUNING (RF)
+----------------------------------------
+Best params: {'max_depth': None, 'min_samples_split': 2, 'n_estimators': 100}
+Best CV F1  : 1.0000
+Test Accuracy : 1.0000  (delta +0.0000)
+Test F1 Score : 1.0000  (delta +0.0000)
+
+PHASE 7 -- FEATURE IMPORTANCE
+----------------------------------------
+       Feature  Importance
+   Temperature    0.268781
+Pressure_Score    0.247122
+  EDA_Moisture    0.211496
+          SpO2    0.186513
+     HeartRate    0.086088
+
+PHASE 8 -- MODEL SAVING
+----------------------------------------
+Model  : models\heart_monitor.pkl
+Scaler : models\scaler.pkl
